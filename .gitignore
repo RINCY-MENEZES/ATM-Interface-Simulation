@@ -1,0 +1,11 @@
+fp-info-cache
+
+_autosave*
+
+*-backups/
+
+__MACOSX/
+.DS_Store
+
+desktop.ini
+Thumbs.db
